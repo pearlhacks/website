@@ -6,7 +6,7 @@ export const register_volunteer = "https://form.typeform.com/to/CeiTB91p";
 export const register_mentor = "http://bit.ly/ph2025mentor";
 
 export const mlh_codeofconduct =
-  "https://mlh.io/code-of-conduct";
+  "https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md";
 
 export const link_discord = "https://bit.ly/PH25Discord";
 export const link_discord_2026 = "http://Tinyurl.com/ph26discord";
