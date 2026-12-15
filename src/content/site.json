@@ -14,8 +14,8 @@
       { "label": "FAQ", "href": "/#faq" }
     ],
     "mlhBadge": {
-      "href": "https://mlh.io/na?utm_source=na-hackathon&utm_medium=TrustBadge&utm_campaign=2027-season&utm_content=white",
-      "image": "https://s3.amazonaws.com/logged-assets/trust-badge/2027/mlh-trust-badge-2027-white.svg",
+      "href": "https://www.mlh.com/na?utm_source=na-hackathon&utm_medium=TrustBadge&utm_campaign=2027-season&utm_content=white",
+      "image": "https://logged-assets.s3.amazonaws.com/trust-badge/2027/mlh-trust-badge-2027-white.svg",
       "alt": "Major League Hacking 2027 Hackathon Season"
     }
   },

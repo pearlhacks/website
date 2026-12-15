@@ -33,7 +33,7 @@ export function Nav({ settings }: NavProps) {
       </a>
       <header className="sticky top-0 z-50 w-full bg-postal-navy text-postal-paper shadow-sm [--focus-ring:theme(colors.postal.paper)]">
         {/* Right padding leaves room for the MLH badge hanging over the bar. */}
-        <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between px-4 pr-24 md:pr-32">
+        <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between px-4 pr-[120px] md:pr-[160px]">
           <Link href="/" className="flex items-center gap-2 font-sans font-bold text-lg">
             <Image src="/images/PH2026Logo.svg" alt="" width={40} height={40} />
             <span>{name}</span>
@@ -69,13 +69,15 @@ export function Nav({ settings }: NavProps) {
         </div>
       </header>
 
-      {/* MLH requires the trust badge at the top right of member events' homepages.
-          Fixed, so it stays in that corner while the page scrolls. */}
+      {/* MLH's 2027 trust badge, placed and sized as their embed at
+          mlh.com/brand-guidelines#trust-badge: fixed at the top right, 10% of
+          the page width between 60px and 100px. */}
       <a
+        id="mlh-trust-badge"
         href={mlhBadge.href}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed right-4 top-0 z-[60] block w-[60px] md:right-6 md:w-[84px]"
+        className="fixed right-[50px] top-0 z-[10000] block w-[10%] min-w-[60px] max-w-[100px]"
       >
         <Image
           src={mlhBadge.image}
