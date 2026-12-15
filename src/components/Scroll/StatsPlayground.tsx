@@ -112,7 +112,7 @@ export function StatsPlayground({ stats }: StatsPlaygroundProps) {
                     <div data-flip className="relative">
                       <div className="rounded-2xl bg-white p-2 shadow-lg">
                         <Image
-                          src={`/art/stats/photo-${index + 1}.webp`}
+                          src={`/art/numbers/photo-${index + 1}.webp`}
                           alt={photo.alt}
                           width={1200}
                           height={900}

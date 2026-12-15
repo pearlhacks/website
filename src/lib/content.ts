@@ -71,7 +71,7 @@ export interface WeekendStep {
 export interface Stats {
   title: string;
   items: { value: string; label: string }[];
-  /** Alt text for public/art/stats/photo-1.webp, photo-2.webp, … in order. */
+  /** Alt text for public/art/numbers/photo-1.webp (not "stats": ad blockers block /stats/ paths), photo-2.webp, … in order. */
   photos: { alt: string }[];
 }
 
